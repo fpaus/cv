@@ -21,6 +21,7 @@ Source for Fabrizio Dante Pauselli's CV, rendered with [RenderCV](https://github
 | `ai` | AI Engineer, Agent Systems, AI Platform | `dist/..._AI_Engineer[_ES].pdf` |
 | `em` | Engineering Manager, Head of Engineering | `dist/..._Engineering_Manager[_ES].pdf` |
 | `sa` | Solutions Architect, AI Architect, Forward Deployed | `dist/..._Solutions_AI_Architect[_ES].pdf` |
+| `go` | Go Developer, Backend Engineer (Go-first) | `dist/..._Go_Developer[_ES].pdf` |
 
 ## Master file rules
 

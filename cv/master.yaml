@@ -141,6 +141,388 @@ variants:
         productivo (LiteLLM), integraciones MCP y flujos agénticos con guardrails. Como docente y
         mentor, hago claras las decisiones técnicas tanto para ingenieros como para stakeholders.
 
+  go:
+    file_suffix: _Go_Developer
+    headline:
+      en: Backend Engineer · Go / .NET · Cloud & AI Tooling
+      es: Backend Engineer · Go / .NET · Cloud y herramientas de IA
+    sections: [summary, skills, experience, projects, education, languages, teaching]
+    summary:
+      en: >
+        Backend engineer with 10+ years in software engineering who builds his tooling in Go: CLI
+        tools, stdio MCP servers (official Go MCP SDK), GraphQL clients and small HTTP services that
+        feed daily reports, iteration boards and weekly feedback for two engineering teams. The rest
+        of my career is C#/.NET on Azure, as architect and tech lead, so I bring production habits to
+        Go: architecture tests, CI gates, Terraform and spend-aware cloud. I benchmarked Go against
+        C# Native AOT for MCP over stdio and I teach backend engineering.
+      es: >
+        Ingeniero backend con más de 10 años en ingeniería de software que construye sus herramientas
+        en Go: CLIs, servidores MCP sobre stdio (SDK oficial de Go para MCP), clientes GraphQL y
+        pequeños servicios HTTP que alimentan los reportes diarios, los tableros de iteración y el
+        feedback semanal de dos equipos. El resto de mi carrera es C#/.NET en Azure, como arquitecto y
+        tech lead, así que llevo hábitos de producción a Go: tests de arquitectura, gates de CI,
+        Terraform y nube con control de gasto. Comparé Go contra C# Native AOT para MCP sobre stdio
+        y enseño ingeniería backend.
+
+  # Tailored variants (2026-10-15 shortlist). Each inherits sections and item selection from `base`.
+  staff-thinkus:
+    base: staff
+    file_suffix: _Backend_Architect_ThinkUs
+    headline:
+      en: Backend Architect · C# / .NET · Azure · AI-Assisted Engineering
+      es: Arquitecto Backend · C# / .NET · Azure · Ingeniería asistida por IA
+    summary:
+      en: >
+        Backend architect with 10+ years in software engineering on C#/.NET and Azure. As Lead
+        Architect at a remittance fintech I led the split of a ~50-microservice monorepo, its
+        migration from .NET Core 2 to .NET 6 and 8, and the project that put 500+ Azure resources
+        under Terraform. Today I own the backend architecture of a .NET / Angular platform and record
+        its core decisions as ADRs (90+). I use Claude Code every day and build with it: 30+ Claude
+        Code skills, MCP servers, a 5-agent review process on every pull request and atdd-kit, which
+        enforces 160+ architecture rules in CI.
+      es: >
+        Arquitecto backend con más de 10 años en ingeniería de software sobre C#/.NET y Azure. Como
+        Lead Architect en una fintech de remesas lideré la división de un monorepo de ~50
+        microservicios, su migración de .NET Core 2 a .NET 6 y 8, y el proyecto que puso más de 500
+        recursos de Azure bajo Terraform. Hoy soy responsable de la arquitectura backend de una
+        plataforma .NET / Angular y registro sus decisiones centrales como ADRs (más de 90). Uso
+        Claude Code todos los días y construyo con él: más de 30 skills de Claude Code, servidores
+        MCP, un proceso de revisión con 5 agentes en cada pull request y atdd-kit, que hace cumplir
+        más de 160 reglas de arquitectura en CI.
+
+  staff-atmosera:
+    base: sa
+    file_suffix: _Principal_Cloud_Architect_Atmosera
+    headline:
+      en: Principal Cloud Architect · Azure · Terraform · AI-Assisted Development
+      es: Principal Cloud Architect · Azure · Terraform · Desarrollo asistido por IA
+    summary:
+      en: >
+        Cloud architect with 10+ years in software engineering, specialized in Azure and .NET. At a
+        remittance fintech I built and headed the Architecture & Cloud Infrastructure department and
+        led the project that put 500+ Azure resources under Terraform, cutting provisioning from
+        hours or days to under an hour. I turn individual requests into reusable patterns: company-wide
+        architecture standards for security and high availability, architecture-as-code with LikeC4
+        and .NET Aspire starters. I also evaluate and roll out AI-assisted development: Claude Code
+        skills, a 5-agent review process and a production LiteLLM gateway on Azure.
+      es: >
+        Arquitecto cloud con más de 10 años en ingeniería de software, especializado en Azure y .NET.
+        En una fintech de remesas armé y dirigí el departamento de Arquitectura e Infraestructura
+        Cloud y lideré el proyecto que puso más de 500 recursos de Azure bajo Terraform, bajando el
+        aprovisionamiento de horas o días a menos de una hora. Convierto pedidos puntuales en patrones
+        reutilizables: estándares de arquitectura de seguridad y alta disponibilidad para toda la
+        empresa, arquitectura como código con LikeC4 y starters de .NET Aspire. También evalúo y
+        despliego desarrollo asistido por IA: skills de Claude Code, un proceso de revisión con 5
+        agentes y un gateway LiteLLM productivo en Azure.
+
+  ai-epam-lead:
+    base: ai
+    file_suffix: _Lead_AI_Developer_EPAM
+    headline:
+      en: Lead AI Developer · C# / .NET · Agentic SDLC Automation
+      es: Lead AI Developer · C# / .NET · Automatización agéntica del SDLC
+    summary:
+      en: >
+        Tech lead and AI engineer with 10+ years of C#/.NET and Azure. I lead two teams (7 people) and
+        build the agentic systems they use across the SDLC: an AI code review process with 5 parallel
+        agents on every pull request, an autonomous bug sweep that delivered 65 PRs and 74 traced bugs
+        in one unattended run, and an AI-driven regression QA process. I built a production LiteLLM
+        gateway on Azure with spend tracking per team and model, MCP servers and 30+ Claude Code
+        skills, held in line by architecture tests in GitHub Actions.
+      es: >
+        Tech lead y AI engineer con más de 10 años en C#/.NET y Azure. Lidero dos equipos (7
+        personas) y construyo los sistemas agénticos que usan en todo el SDLC: revisión de código con
+        5 agentes en paralelo en cada pull request, una barrida de bugs autónoma que entregó 65 PRs y
+        74 bugs trazados en una corrida desatendida, y un proceso de QA de regresión con IA. Construí
+        un gateway LiteLLM productivo en Azure con control de gasto por equipo y modelo, servidores
+        MCP y más de 30 skills de Claude Code, sostenidos por tests de arquitectura en GitHub Actions.
+
+  sa-epam-integration:
+    base: sa
+    file_suffix: _Solution_Architect_Integration_EPAM
+    headline:
+      en: Solution Architect · APIs & Integration · Azure / .NET
+      es: Arquitecto de Soluciones · APIs e Integración · Azure / .NET
+    summary:
+      en: >
+        Solution architect with 10+ years in software engineering, specialized in Azure and .NET.
+        I led the split of a ~50-microservice monorepo and its migration from .NET Core 2 to .NET 6
+        and 8, and the definition of company-wide architecture standards at a remittance fintech.
+        As a consultant I took a wholesale bank's collections hub from requirements to an approved
+        design with Kafka (outbox/inbox), recorded in 7 ADRs and a LikeC4 model. I guide .NET teams
+        through ADRs (90+ on my current platform) and enforce the agreed boundaries with automated
+        architecture tests.
+      es: >
+        Arquitecto de soluciones con más de 10 años en ingeniería de software, especializado en Azure
+        y .NET. Lideré la división de un monorepo de ~50 microservicios y su migración de .NET Core 2
+        a .NET 6 y 8, y la definición de estándares de arquitectura para toda una fintech de remesas.
+        Como consultor llevé el hub de cobranzas de un banco mayorista de los requerimientos a un
+        diseño aprobado con Kafka (outbox/inbox), registrado en 7 ADRs y un modelo LikeC4. Guío a
+        equipos .NET con ADRs (más de 90 en mi plataforma actual) y hago cumplir los límites
+        acordados con tests de arquitectura automatizados.
+
+  staff-epam-techlead:
+    base: staff
+    file_suffix: _DotNet_Tech_Lead_EPAM
+    headline:
+      en: .NET Tech Lead · C# · Azure · Testing & CI/CD
+      es: .NET Tech Lead · C# · Azure · Testing y CI/CD
+    summary:
+      en: >
+        .NET tech lead with 10+ years in software engineering. I lead two teams (7 people) that ship
+        a .NET / Angular platform on Azure in 2-week iterations, and I set its technical bar: a
+        quality system with ~3,000 unit, 1,600 integration (Testcontainers) and 4,400 UI tests,
+        mutation testing and architecture tests gated in GitHub Actions. Before that I led two teams
+        as Lead Architect at a remittance fintech, where I led the migration of ~50 microservices from
+        .NET Core 2 to .NET 6 and 8. I use Claude Code daily and built the AI-assisted review process
+        my teams run on every pull request.
+      es: >
+        Tech lead .NET con más de 10 años en ingeniería de software. Lidero dos equipos (7 personas)
+        que entregan una plataforma .NET / Angular en Azure en iteraciones de 2 semanas, y defino su
+        nivel técnico: un sistema de calidad con ~3.000 tests unitarios, 1.600 de integración
+        (Testcontainers) y 4.400 de UI, mutation testing y tests de arquitectura en GitHub Actions.
+        Antes lideré dos equipos como Lead Architect en una fintech de remesas, donde lideré la
+        migración de ~50 microservicios de .NET Core 2 a .NET 6 y 8. Uso Claude Code a diario y
+        construí el proceso de revisión asistido por IA que mis equipos corren en cada pull request.
+
+  staff-bridgenext:
+    base: sa
+    file_suffix: _Feature_Architect_Bridgenext
+    headline:
+      en: Software Architect · AI-Ready Enterprise Applications · .NET / Azure
+      es: Arquitecto de Software · Aplicaciones empresariales con IA · .NET / Azure
+    summary:
+      en: >
+        Software architect with 10+ years in software engineering on .NET and Azure. I own the
+        architecture of a .NET / Angular / SQL Server platform used by 8 roles, and I write its
+        decisions down: 90+ ADRs covering the authorization model, the audit trail and a core data restructuring.
+        I keep AI-generated code inside that architecture with atdd-kit (specs with OpenSpec, 160+
+        rules enforced as tests, blocking pull requests in CI) and a 5-agent review on every PR. I
+        built MCP servers and a LiteLLM gateway with Key Vault and Entra ID, and I lead two teams
+        (7 people) across delivery.
+      es: >
+        Arquitecto de software con más de 10 años en ingeniería de software sobre .NET y Azure. Soy
+        responsable de la arquitectura de una plataforma .NET / Angular / SQL Server usada por 8 roles
+        y dejo sus decisiones por escrito: más de 90 ADRs sobre el modelo de autorización, la
+        auditoría y una reestructuración central de datos. Mantengo el código generado por IA dentro de esa arquitectura
+        con atdd-kit (specs con OpenSpec, más de 160 reglas como tests, bloqueando pull requests en
+        CI) y una revisión con 5 agentes en cada PR. Construí servidores MCP y un gateway LiteLLM con
+        Key Vault y Entra ID, y lidero dos equipos (7 personas).
+
+  ai-bridgenext:
+    base: ai
+    file_suffix: _AI_Engineer_Bridgenext
+    headline:
+      en: AI Engineer · .NET on Azure · Agents, Tool Calling & Evals
+      es: AI Engineer · .NET en Azure · Agentes, tool calling y evals
+    summary:
+      en: >
+        AI engineer with 10+ years of .NET and Azure backend and architecture work. I build agents
+        with tool calling that run in production workflows: an AI code review process with 5
+        parallel agents, an autonomous bug sweep that delivered 65 PRs in one run and an AI-driven
+        regression QA process that runs its cases in Playwright. I designed a production LiteLLM
+        gateway on Azure with spend tracking per team and model, MCP servers and 30+ Claude Code
+        skills. Architecture tests in CI keep AI-written code within the design.
+      es: >
+        AI engineer con más de 10 años de trabajo backend y de arquitectura en .NET y Azure.
+        Construyo agentes con tool calling que corren en flujos productivos: revisión de código con
+        5 agentes en paralelo, una barrida de bugs autónoma que entregó 65 PRs en una corrida y un
+        proceso de QA de regresión con IA que ejecuta sus casos en Playwright. Diseñé un gateway
+        LiteLLM productivo en Azure con control de gasto por equipo y modelo, servidores MCP y más de
+        30 skills de Claude Code. Los tests de arquitectura en CI mantienen el código escrito por IA
+        dentro del diseño.
+
+  staff-gini:
+    base: staff
+    file_suffix: _Senior_DotNet_AI_Azure_Gini
+    headline:
+      en: Senior .NET Engineer · Azure · AI-Assisted Development
+      es: Senior .NET Engineer · Azure · Desarrollo asistido por IA
+    summary:
+      en: >
+        Senior .NET engineer and architect with 10+ years in software engineering. I design and
+        build C#/.NET systems on Azure with ASP.NET Core Web APIs, EF Core, SQL Server and Azure
+        Functions, provisioned with Terraform (I led the project that put 500+ Azure resources under
+        it) and monitored with Application Insights. I hardened my current
+        platform's Azure security end to end and built its test system. I work with Claude Code
+        every day: 30+ skills, MCP servers and a 5-agent review process with guardrails on every
+        pull request.
+      es: >
+        Ingeniero .NET senior y arquitecto con más de 10 años en ingeniería de software. Diseño y
+        construyo sistemas C#/.NET en Azure con ASP.NET Core Web APIs, EF Core, SQL Server y Azure
+        Functions, aprovisionados con Terraform (lideré el proyecto que puso más de 500 recursos de
+        Azure bajo Terraform) y monitoreados con Application Insights. Reforcé de punta a punta la
+        seguridad en Azure de mi plataforma actual y construí su sistema de tests. Trabajo con Claude
+        Code todos los días: más de 30 skills, servidores MCP y un proceso de revisión con 5 agentes
+        y guardrails en cada pull request.
+
+  staff-quintoandar:
+    base: staff
+    file_suffix: _Staff_Engineer_QuintoAndar
+    headline:
+      en: Staff Software Engineer · Distributed Systems · Architecture
+      es: Staff Software Engineer · Sistemas distribuidos · Arquitectura
+    summary:
+      en: >
+        Staff-level engineer and architect with 10+ years in software engineering. At a cross-border
+        remittance fintech I led the split of a ~50-microservice monorepo into one repository per
+        service, its migration to .NET 6 and 8, and the company-wide standards for security and high
+        availability. I make trade-offs explicit and written: 90+ ADRs on my current platform, from
+        the authorization model to the audit trail. I raise the technical bar of the teams I work
+        with through architecture tests, mutation testing and an AI-assisted review process on every
+        pull request, and by mentoring and teaching backend engineering.
+      es: >
+        Ingeniero de nivel Staff y arquitecto con más de 10 años en ingeniería de software. En una
+        fintech de remesas internacionales lideré la división de un monorepo de ~50 microservicios
+        en un repositorio por servicio, su migración a .NET 6 y 8, y los estándares de seguridad y
+        alta disponibilidad de toda la empresa. Hago explícitos y escritos los trade-offs: más de 90
+        ADRs en mi plataforma actual, del modelo de autorización a la auditoría. Subo el nivel
+        técnico de los equipos con tests de arquitectura, mutation testing y un proceso de revisión
+        asistido por IA en cada pull request, y con mentoría y docencia en ingeniería backend.
+
+  sa-ey:
+    base: sa
+    file_suffix: _AI_Domain_Architect_EY
+    headline:
+      en: AI Solutions Architect · GenAI Platforms & Guardrails · Azure
+      es: Arquitecto de Soluciones de IA · Plataformas GenAI y guardrails · Azure
+    summary:
+      en: >
+        Solutions architect with 10+ years in software engineering, specialized in Azure, .NET and
+        AI platforms. I designed and built a company-wide LLM gateway (LiteLLM) as a production Azure
+        deployment with Entra ID, Key Vault, private PostgreSQL and spend tracking per team and
+        model. I turn AI practices into reusable, governed assets: atdd-kit enforces 160+
+        architecture rules on AI-generated code, 30+ Claude Code skills cover the delivery cycle, and
+        90+ ADRs record the decisions. Earlier I led the architecture standards for security and
+        high availability at a remittance fintech.
+      es: >
+        Arquitecto de soluciones con más de 10 años en ingeniería de software, especializado en
+        Azure, .NET y plataformas de IA. Diseñé y construí un gateway de LLMs para toda la empresa
+        (LiteLLM) como despliegue productivo en Azure con Entra ID, Key Vault, PostgreSQL privado y control
+        de gasto por equipo y modelo. Convierto prácticas de IA en activos reutilizables y
+        gobernados: atdd-kit hace cumplir más de 160 reglas de arquitectura sobre el código generado
+        por IA, más de 30 skills de Claude Code cubren el ciclo de entrega y más de 90 ADRs registran
+        las decisiones. Antes lideré los estándares de seguridad y alta disponibilidad de una fintech
+        de remesas.
+
+  staff-proxify:
+    base: staff
+    file_suffix: _Senior_Backend_DotNet_Proxify
+    headline:
+      en: Senior Backend Engineer · C# / .NET · Azure · Software Architecture
+      es: Senior Backend Engineer · C# / .NET · Azure · Arquitectura de software
+    summary:
+      en: >
+        Senior backend engineer and architect with 10+ years in software engineering. I design and
+        build C#/.NET systems with ASP.NET Core, EF Core, SQL Server and Azure Functions, and I have
+        worked across microservices and modular monoliths: I led the split of a ~50-microservice
+        monorepo and its migration to .NET 6 and 8. I set and review the standards teams follow:
+        Clean Architecture, CQRS, architecture tests, 90+ ADRs and an AI-assisted review on every
+        pull request. I have worked remotely as an independent architect since 2019.
+      es: >
+        Ingeniero backend senior y arquitecto con más de 10 años en ingeniería de software. Diseño y
+        construyo sistemas C#/.NET con ASP.NET Core, EF Core, SQL Server y Azure Functions, y trabajé
+        tanto con microservicios como con monolitos modulares: lideré la división de un monorepo de
+        ~50 microservicios y su migración a .NET 6 y 8. Defino y reviso los estándares que siguen los
+        equipos: Clean Architecture, CQRS, tests de arquitectura, más de 90 ADRs y una revisión
+        asistida por IA en cada pull request. Trabajo de forma remota como arquitecto independiente
+        desde 2019.
+
+  ai-xbow:
+    base: ai
+    file_suffix: _AI_Systems_Engineer_XBOW
+    headline:
+      en: AI Systems Engineer · Multi-Agent Orchestration · Evaluation
+      es: AI Systems Engineer · Orquestación multiagente · Evaluación
+    summary:
+      en: >
+        AI engineer with 10+ years in software engineering. I build multi-agent systems that run
+        unattended and are judged by results: an autonomous bug sweep (12 hunt rounds, ~9 fix agents
+        per run) that delivered 65 PRs and 74 bugs traced to their cause in 7.5 hours, a 5-agent code
+        review that includes a security agent, and an AI-driven QA process that files bugs with video
+        evidence. I run them on a LiteLLM gateway with spend tracking and on MCP servers I built in
+        Go, with TypeScript and C# around them.
+      es: >
+        AI engineer con más de 10 años en ingeniería de software. Construyo sistemas multiagente que
+        corren desatendidos y se miden por resultados: una barrida de bugs autónoma (12 rondas de
+        búsqueda, ~9 agentes de corrección por corrida) que entregó 65 PRs y 74 bugs trazados a su
+        causa en 7,5 horas, una revisión de código con 5 agentes que incluye uno de seguridad, y un
+        proceso de QA con IA que reporta bugs con evidencia en video. Los corro sobre un gateway
+        LiteLLM con control de gasto y sobre servidores MCP que construí en Go, con TypeScript y C#
+        alrededor.
+
+  em-tiendanube:
+    base: em
+    file_suffix: _Engineering_Manager_Tiendanube
+    headline:
+      en: Engineering Manager · Fintech & Payments · .NET / Azure
+      es: Engineering Manager · Fintech y pagos · .NET / Azure
+    summary:
+      en: >
+        Engineering manager with 10+ years in software engineering and 4+ years leading teams, with a
+        background in fintech. At a cross-border remittance fintech I built and headed the
+        Architecture & Cloud Infrastructure department (6 senior engineers, two teams) and led the
+        technology roadmap for scalability with business stakeholders. Today I lead two teams (7
+        people) in 2-week iterations: performance evaluations, onboarding, capacity planning and
+        stakeholder demos. I stay close to the architecture and I designed the AI-assisted review
+        and QA process my teams use.
+      es: >
+        Engineering manager con más de 10 años en ingeniería de software y más de 4 años liderando
+        equipos, con experiencia en fintech. En una fintech de remesas internacionales armé y dirigí
+        el departamento de Arquitectura e Infraestructura Cloud (6 ingenieros senior, dos equipos) y
+        lideré el roadmap tecnológico de escalabilidad junto a stakeholders de negocio. Hoy lidero
+        dos equipos (7 personas) en iteraciones de 2 semanas: evaluaciones de desempeño, onboarding,
+        planificación por capacidad y demos a stakeholders. Sigo cerca de la arquitectura y diseñé
+        el proceso de revisión y QA asistido por IA que usan mis equipos.
+
+  em-givedirectly:
+    base: em
+    file_suffix: _Senior_EM_Platform_GiveDirectly
+    headline:
+      en: Senior Engineering Manager · Platform · .NET / Azure
+      es: Senior Engineering Manager · Plataforma · .NET / Azure
+    summary:
+      en: >
+        Engineering manager with 10+ years in software engineering and 4+ years managing engineers
+        through full delivery cycles. At a cross-border remittance fintech, a money-movement
+        platform, I hired and led 6 senior engineers in two teams for three years and ran their
+        performance reviews. Today I lead two teams (7 people) that ship a platform in 2-week
+        iterations: weekly performance evaluations, onboarding of 5 hires in 2026, capacity planning
+        and stakeholder demos. I remain hands-on in architecture and code review.
+      es: >
+        Engineering manager con más de 10 años en ingeniería de software y más de 4 años gestionando
+        ingenieros durante ciclos completos de entrega. En una fintech de remesas internacionales,
+        una plataforma de movimiento de dinero, contraté y lideré 6 ingenieros senior en dos equipos
+        durante tres años y llevé sus evaluaciones de desempeño. Hoy lidero dos equipos (7 personas)
+        que entregan una plataforma en iteraciones de 2 semanas: evaluaciones semanales de
+        desempeño, onboarding de 5 ingresos en 2026, planificación por capacidad y demos a
+        stakeholders. Sigo activo en arquitectura y revisión de código.
+
+  sa-fullstack:
+    base: ai
+    file_suffix: _Forward_Deployed_Engineer_FullStack
+    headline:
+      en: Forward Deployed Engineer · Agentic AI Systems · TypeScript / .NET
+      es: Forward Deployed Engineer · Sistemas de IA agénticos · TypeScript / .NET
+    summary:
+      en: >
+        Architect and AI engineer with 10+ years in software engineering who ships agentic systems
+        beyond the demo stage. My teams run them every day: a 5-agent code review on every pull
+        request, an autonomous bug sweep that delivered 65 PRs in one run and an AI-driven regression
+        QA process. I work daily with Claude Code, opencode and Antigravity, built 30+ Claude Code
+        skills and MCP servers, and record architecture decisions as ADRs (90+). I build in C#/.NET,
+        TypeScript (Angular, NestJS) and Go, and I explain technical decisions to engineers and
+        stakeholders as a teacher and consultant.
+      es: >
+        Arquitecto y AI engineer con más de 10 años en ingeniería de software que lleva sistemas
+        agénticos más allá de la demo. Mis equipos los usan a diario: una revisión de código con 5
+        agentes en cada pull request, una barrida de bugs autónoma que entregó 65 PRs en una corrida
+        y un proceso de QA de regresión con IA. Trabajo a diario con Claude Code, opencode y
+        Antigravity, construí más de 30 skills de Claude Code y servidores MCP, y registro las
+        decisiones de arquitectura como ADRs (más de 90). Construyo en C#/.NET, TypeScript (Angular,
+        NestJS) y Go, y explico decisiones técnicas a ingenieros y stakeholders como docente y
+        consultor.
+
 section_titles:
   summary: {en: Summary, es: Perfil}
   skills: {en: Skills, es: Habilidades}
@@ -152,8 +534,14 @@ section_titles:
   volunteering: {en: Volunteering, es: Voluntariado}
 
 skills:
+  - label: {en: Go, es: Go}
+    in: [go]
+    rank: {go: 1}
+    details:
+      en: CLI tools, stdio MCP servers (Go MCP SDK), GraphQL and REST clients, HTTP services, goroutines and channels, table-driven tests, single-binary cross-platform builds
+      es: CLIs, servidores MCP sobre stdio (SDK de Go para MCP), clientes GraphQL y REST, servicios HTTP, goroutines y channels, tests table-driven, binarios únicos multiplataforma
   - label: {en: Backend, es: Backend}
-    rank: {staff: 1, generic: 1}
+    rank: {staff: 1, generic: 1, go: 2}
     details:
       en: C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, .NET Aspire, Hangfire, Native AOT, Avalonia, Node.js (NestJS), Python, Go
       es: C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, .NET Aspire, Hangfire, Native AOT, Avalonia, Node.js (NestJS), Python, Go
@@ -199,11 +587,11 @@ experience:
         en: "Lead two engineering teams (7 people) that ship in 2-week iterations: I run capacity planning, iteration demos to stakeholders and the technical roadmap."
         es: "Lidero dos equipos de ingeniería (7 personas) que entregan en iteraciones de 2 semanas: planificación por capacidad, demos a stakeholders y roadmap técnico."
       - id: platform
-        rank: {em: 2}
+        rank: {em: 2, go: 2}
         en: Own the architecture and delivery of the company's operations platform (SOWs, allocations, invoicing, performance feedback, compensation; ~20 screens, 8 roles) on .NET, Angular, Azure Functions and SQL Server, orchestrated with .NET Aspire.
         es: Responsable de la arquitectura y la entrega de la plataforma de operaciones de la empresa (SOWs, asignaciones, facturación, feedback, compensaciones; ~20 pantallas, 8 roles) en .NET, Angular, Azure Functions y SQL Server con .NET Aspire.
       - id: review
-        rank: {em: 4, ai: 2}
+        rank: {em: 4, ai: 2, go: 3}
         en: "Designed the AI-assisted code review process the teams run on every pull request: 5 agents in parallel (checks, standards, spec, tests, security) that handle stacked chains of up to 13 PRs and enforce the coding and architecture standards I define."
         es: "Diseñé el proceso de revisión asistido por IA que los equipos aplican a cada pull request: 5 agentes en paralelo (checks, estándares, spec, tests, seguridad) que cubren cadenas de hasta 13 PRs apilados y hacen valer los estándares que defino."
       - id: bugsweep
@@ -236,17 +624,22 @@ experience:
         en: "Hardened the platform's Azure footprint end to end: identity-based access between services, closed network exposure and restricted SQL Server access."
         es: "Reforcé la seguridad de la plataforma en Azure de punta a punta: acceso por identidad entre servicios, red cerrada y SQL Server restringido."
       - id: litellm
-        in: [generic, ai, sa, staff]
+        in: [generic, ai, sa, staff, go]
         rank: {ai: 5, sa: 1}
         en: "Designed and built the company-wide LLM gateway (LiteLLM) for engineers and for products with agentic capabilities, local and hosted models, as a production-grade Azure deployment with spend tracking per team and model: Terraform (24 resources), App Service, private PostgreSQL, Key Vault, Entra ID, Application Insights, budget alerts."
         es: "Diseñé y construí el gateway de LLMs de toda la empresa (LiteLLM), para ingenieros y para productos con capacidades agénticas, con modelos locales y de suscripción, como despliegue productivo en Azure con gasto por equipo y modelo: Terraform (24 recursos), App Service, PostgreSQL privado, Key Vault, Entra ID, Application Insights, alertas de presupuesto."
+      - id: gotools
+        in: [go]
+        rank: {go: 1}
+        en: "Built the teams' GitHub automation in Go: the ghauto CLI and the ghauto-mcp stdio MCP server (Go MCP SDK, ~18 GraphQL operations against GitHub Projects) that feed daily SOD/EOD reports, iteration boards and weekly feedback. Read-only by design, test-first, shipped as single binaries for Linux and Windows."
+        es: "Construí la automatización de GitHub de los equipos en Go: la CLI ghauto y el servidor MCP ghauto-mcp sobre stdio (SDK de Go para MCP, ~18 operaciones GraphQL contra GitHub Projects) que alimentan los reportes diarios SOD/EOD, los tableros de iteración y el feedback semanal. Solo lectura por diseño, test-first, distribuidos como binarios únicos para Linux y Windows."
       - id: skills
-        in: [generic, ai, em]
+        in: [generic, ai, em, go]
         rank: {ai: 6}
         en: "Built the teams' agentic development toolkit: 30+ Claude Code skills for the whole cycle (spec, change, review, QA, release, daily reports) plus a shared context and memory layer across AI coding agents, so every engineer works the same way with AI."
         es: "Construí el kit de desarrollo agéntico de los equipos: más de 30 skills de Claude Code para todo el ciclo (spec, cambio, revisión, QA, release, reportes) y una capa compartida de contexto y memoria entre agentes, para que todos trabajen igual con IA."
       - id: likec4
-        in: [sa]
+        in: [sa, go]
         rank: {sa: 4}
         en: Established architecture-as-code with LikeC4, a Claude Code bootstrap that scaffolds new architecture repositories in minutes, and 7 multi-language .NET Aspire starters (C#, TypeScript, Python, Go) that make new services consistent from day one.
         es: Instalé arquitectura como código con LikeC4, un bootstrap con Claude Code que genera repositorios de arquitectura en minutos y 7 starters multilenguaje de .NET Aspire (C#, TypeScript, Python, Go) que hacen consistentes los servicios nuevos desde el primer día.
@@ -324,21 +717,27 @@ experience:
 
 projects:
   - label: {en: Unified Workbench, es: Unified Workbench}
-    in: [generic, staff, ai, em]
+    in: [generic, staff, ai, em, go]
     rank: {staff: 1, ai: 2}
     details:
       en: "Agent-built product: a .NET / Avalonia desktop app plus MCP hosts (~37 tools) for daily reports, GitHub boards and effort analysis. I designed it (24 ADRs, LikeC4 model, architecture tests) and had parallel Claude Code subagents implement its ~380-issue backlog with token cost tracked per ticket; 960+ tests."
       es: "Producto construido con agentes: app de escritorio .NET / Avalonia más hosts MCP (~37 tools) para reportes diarios, tableros de GitHub y análisis de esfuerzo. Lo diseñé (24 ADRs, modelo LikeC4, tests de arquitectura) y su backlog de ~380 issues lo implementaron subagentes de Claude Code en paralelo, con costo en tokens por ticket; más de 960 tests."
   - label: {en: Open source, es: Open source}
-    in: [generic, staff, ai]
+    in: [generic, staff, ai, go]
     details:
       en: "pnpm/pnpm#15724 (merged): fix for Windows `.cmd` shims broken by `%` in paths, in Rust and TypeScript with tests. microsoft/aspire#20652: SQL `WithRepl` failure on CRLF scripts."
       es: "pnpm/pnpm#15724 (mergeado): fix de los shims `.cmd` de Windows rotos por un `%` en la ruta, en Rust y TypeScript con tests. microsoft/aspire#20652: falla de `WithRepl` de SQL con scripts CRLF."
   - label: {en: MCP stdio benchmark, es: Benchmark MCP stdio}
-    in: [ai]
+    in: [ai, go]
+    rank: {go: 1}
     details:
-      en: Compared Go and C# Native AOT implementations of an MCP server over stdio transport.
-      es: Comparé implementaciones en Go y en C# Native AOT de un servidor MCP sobre transporte stdio.
+      en: Built the same MCP server in Go and in C# Native AOT and benchmarked both over stdio transport (startup latency, binary size, memory) to choose the stack for agent tooling.
+      es: Construí el mismo servidor MCP en Go y en C# Native AOT y comparé ambos sobre transporte stdio (latencia de arranque, tamaño del binario, memoria) para elegir el stack de las herramientas de agentes.
+  - label: {en: Driving-licence study PWA, es: PWA de estudio para licencia de conducir}
+    in: [go]
+    details:
+      en: Go backend and tooling for a progressive web app with 616 exam questions, published on GitHub Pages as a single binary build.
+      es: Backend y tooling en Go para una PWA con 616 preguntas de examen, publicada en GitHub Pages desde un build de binario único.
   - label: {en: Meeting transcriber, es: Transcriptor de reuniones}
     in: [ai]
     details:

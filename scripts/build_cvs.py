@@ -3,6 +3,7 @@
 Usage:
     python scripts/build_cvs.py            # write generated/*.yaml
     python scripts/build_cvs.py --render   # also render PDFs (and HTML/Markdown for the generic CV)
+    python scripts/build_cvs.py --only staff-acme --render   # one variant only
 
 Outputs:
     generic EN -> build/Fabrizio_Dante_Pauselli.pdf, build/index.html, build/README.md (published to gh-pages)
@@ -89,6 +90,10 @@ def render_settings(variant, lang, stem):
 
 def build(master, variant, lang):
     config = master["variants"][variant]
+    # A tailored variant (e.g. staff-acme) names a `base`: it inherits the base's settings
+    # and selects items by the base's `in` / `rank` tags, then overrides headline, summary, etc.
+    base = config.get("base", variant)
+    config = {**master["variants"][base], **config}
     person = master["person"]
     titles = master["section_titles"]
 
@@ -97,7 +102,7 @@ def build(master, variant, lang):
         if name == "summary":
             body = [text(config["summary"], lang).strip()]
         else:
-            body = [entry(item, variant, lang) for item in select(master[name], variant)]
+            body = [entry(item, base, lang) for item in select(master[name], base)]
         if body:
             sections[text(titles[name], lang)] = body
 
@@ -123,14 +128,18 @@ def build(master, variant, lang):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--render", action="store_true", help="render every generated file with rendercv")
+    parser.add_argument("--only", action="append", metavar="VARIANT", help="build only this variant (repeatable)")
     args = parser.parse_args()
 
     master = yaml.load(MASTER)
+    unknown = set(args.only or []) - set(master["variants"])
+    if unknown:
+        parser.error(f"unknown variant(s): {', '.join(sorted(unknown))}")
     shutil.rmtree(GENERATED, ignore_errors=True)
     GENERATED.mkdir()
 
     paths = []
-    for variant in master["variants"]:
+    for variant in args.only or master["variants"]:
         for lang in LANGUAGES:
             stem, document = build(master, variant, lang)
             path = GENERATED / f"{stem}.yaml"
