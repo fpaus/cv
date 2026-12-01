@@ -523,6 +523,32 @@ variants:
         NestJS) y Go, y explico decisiones técnicas a ingenieros y stakeholders como docente y
         consultor.
 
+  # Own key (no base): items opt in with `in` / `rank` tags for fullstack-svitla.
+  fullstack-svitla:
+    file_suffix: _Full_Stack_DotNet_React_Svitla
+    headline:
+      en: Senior Full Stack Engineer · C# / .NET · React / TypeScript · Azure
+      es: Senior Full Stack Engineer · C# / .NET · React / TypeScript · Azure
+    sections: [summary, skills, experience, projects, education, languages, teaching]
+    summary:
+      en: >
+        Full stack engineer and software architect with 10+ years in software engineering. I build
+        C#/.NET backends with ASP.NET Core, EF Core, SQL Server and Azure Functions, and TypeScript
+        web frontends. Today I own the architecture and delivery of a .NET / Angular platform (~20
+        screens, 8 roles); before that I owned enterprise .NET 6 / React applications from design to
+        production support and led a migration of legacy PHP applications to NestJS and React. I
+        ship through CI/CD pipelines in GitHub Actions on Azure with Terraform, backed by 10,000+ automated tests and an
+        AI-assisted review on every pull request, and I work daily with Claude Code.
+      es: >
+        Ingeniero full stack y arquitecto de software con más de 10 años en ingeniería de software.
+        Construyo backends C#/.NET con ASP.NET Core, EF Core, SQL Server y Azure Functions, y
+        frontends web en TypeScript. Hoy soy responsable de la arquitectura y la entrega de una
+        plataforma .NET / Angular (~20 pantallas, 8 roles); antes fui responsable de aplicaciones
+        empresariales .NET 6 / React desde el diseño hasta el soporte en producción y lideré la
+        migración de aplicaciones legacy en PHP a NestJS y React. Entrego con pipelines de CI/CD en GitHub Actions
+        sobre Azure y Terraform, con más de 10.000 tests automatizados y una revisión asistida por IA en
+        cada pull request, y trabajo a diario con Claude Code.
+
 section_titles:
   summary: {en: Summary, es: Perfil}
   skills: {en: Skills, es: Habilidades}
@@ -541,31 +567,33 @@ skills:
       en: CLI tools, stdio MCP servers (Go MCP SDK), GraphQL and REST clients, HTTP services, goroutines and channels, table-driven tests, single-binary cross-platform builds
       es: CLIs, servidores MCP sobre stdio (SDK de Go para MCP), clientes GraphQL y REST, servicios HTTP, goroutines y channels, tests table-driven, binarios únicos multiplataforma
   - label: {en: Backend, es: Backend}
-    rank: {staff: 1, generic: 1, go: 2}
+    rank: {staff: 1, generic: 1, go: 2, fullstack-svitla: 2}
     details:
       en: C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, .NET Aspire, Hangfire, Native AOT, Avalonia, Node.js (NestJS), Python, Go
       es: C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, .NET Aspire, Hangfire, Native AOT, Avalonia, Node.js (NestJS), Python, Go
   - label: {en: AI Engineering, es: Ingeniería de IA}
-    rank: {ai: 1}
+    rank: {ai: 1, fullstack-svitla: 6}
     details:
       en: LLM gateway and spend tracking (LiteLLM), Model Context Protocol (MCP), AI coding agents (Claude Code, opencode, Antigravity), multi-agent workflows and skills, agent context and memory, AI-assisted code review and QA, local LLMs (Ollama), on-device speech (sherpa-onnx), AI guardrails
       es: Gateway de LLMs y control de gasto (LiteLLM), Model Context Protocol (MCP), agentes de código (Claude Code, opencode, Antigravity), flujos multiagente y skills, contexto y memoria de agentes, revisión de código y QA asistidos por IA, LLMs locales (Ollama), reconocimiento de voz local (sherpa-onnx), guardrails de IA
   - label: {en: Cloud & DevOps, es: Cloud y DevOps}
-    rank: {sa: 1}
+    rank: {sa: 1, fullstack-svitla: 3}
     details:
       en: Azure (App Service, Functions, SQL, Key Vault, Entra ID, managed identities, private endpoints, Application Insights), Terraform, GitHub Actions, Docker, OpenTelemetry
       es: Azure (App Service, Functions, SQL, Key Vault, Entra ID, identidades administradas, private endpoints, Application Insights), Terraform, GitHub Actions, Docker, OpenTelemetry
   - label: {en: Architecture & Quality, es: Arquitectura y calidad}
-    rank: {sa: 2, staff: 2}
+    rank: {sa: 2, staff: 2, fullstack-svitla: 4}
     details:
       en: Clean Architecture, SOLID, CQRS, ADRs, architecture tests, ATDD, spec-driven development (OpenSpec), architecture-as-code (LikeC4), Testcontainers, Playwright, mutation testing (Stryker), stacked PRs, code review
       es: Clean Architecture, SOLID, CQRS, ADRs, tests de arquitectura, ATDD, desarrollo guiado por especificaciones (OpenSpec), arquitectura como código (LikeC4), Testcontainers, Playwright, mutation testing (Stryker), PRs apilados, code review
   - label: {en: Frontend, es: Frontend}
-    in: [generic, staff, ai, sa]
+    in: [generic, staff, ai, sa, fullstack-svitla]
+    rank: {fullstack-svitla: 1}
     details:
-      en: Angular, TypeScript, React, Next.js
-      es: Angular, TypeScript, React, Next.js
+      en: Angular, TypeScript, React, Next.js, React Native
+      es: Angular, TypeScript, React, Next.js, React Native
   - label: {en: Data, es: Datos}
+    rank: {fullstack-svitla: 5}
     details:
       en: SQL Server, PostgreSQL, SQLite, query optimization
       es: SQL Server, PostgreSQL, SQLite, optimización de consultas
@@ -583,15 +611,15 @@ experience:
     end_date: present
     highlights:
       - id: teams
-        rank: {em: 1}
+        rank: {em: 1, fullstack-svitla: 7}
         en: "Lead two engineering teams (7 people) that ship in 2-week iterations: I run capacity planning, iteration demos to stakeholders and the technical roadmap."
         es: "Lidero dos equipos de ingeniería (7 personas) que entregan en iteraciones de 2 semanas: planificación por capacidad, demos a stakeholders y roadmap técnico."
       - id: platform
-        rank: {em: 2, go: 2}
+        rank: {em: 2, go: 2, fullstack-svitla: 1}
         en: Own the architecture and delivery of the company's operations platform (SOWs, allocations, invoicing, performance feedback, compensation; ~20 screens, 8 roles) on .NET, Angular, Azure Functions and SQL Server, orchestrated with .NET Aspire.
         es: Responsable de la arquitectura y la entrega de la plataforma de operaciones de la empresa (SOWs, asignaciones, facturación, feedback, compensaciones; ~20 pantallas, 8 roles) en .NET, Angular, Azure Functions y SQL Server con .NET Aspire.
       - id: review
-        rank: {em: 4, ai: 2, go: 3}
+        rank: {em: 4, ai: 2, go: 3, fullstack-svitla: 3}
         en: "Designed the AI-assisted code review process the teams run on every pull request: 5 agents in parallel (checks, standards, spec, tests, security) that handle stacked chains of up to 13 PRs and enforce the coding and architecture standards I define."
         es: "Diseñé el proceso de revisión asistido por IA que los equipos aplican a cada pull request: 5 agentes en paralelo (checks, estándares, spec, tests, seguridad) que cubren cadenas de hasta 13 PRs apilados y hacen valer los estándares que defino."
       - id: bugsweep
@@ -605,12 +633,12 @@ experience:
         en: "Built the AI-assisted regression QA process (plan, run, triage): agents derive the test cases from merged PRs, run them in Playwright with video evidence and file the bugs. First pass: 56 cases from 90 PRs, 10 bugs reported."
         es: "Construí el proceso de QA de regresión asistido por IA (plan, ejecución, triage): los agentes derivan los casos de los PRs mergeados, los corren en Playwright con video y reportan los bugs. Primera pasada: 56 casos de 90 PRs, 10 bugs."
       - id: quality
-        rank: {staff: 1}
+        rank: {staff: 1, fullstack-svitla: 2}
         en: "Built the platform's quality system: ratcheted architecture tests, mutation testing (Stryker), analyzer and lint ratchets, and suites of ~3,000 unit, 1,600 integration (Testcontainers) and 4,400 UI tests. Cut CI spend with on-demand checks and local integration runs from 22 to 3 minutes."
         es: "Construí el sistema de calidad de la plataforma: tests de arquitectura, mutation testing (Stryker), ratchets de analizadores y lint, y suites de ~3.000 tests unitarios, 1.600 de integración (Testcontainers) y 4.400 de UI. Reduje el gasto de CI con checks bajo demanda y la integración local de 22 a 3 min."
       - id: atdd
-        in: [staff, ai, sa]
-        rank: {ai: 4, staff: 2}
+        in: [staff, ai, sa, fullstack-svitla]
+        rank: {ai: 4, staff: 2, fullstack-svitla: 6}
         en: Created atdd-kit, a guardrail system that keeps AI-generated code within the architecture. It generates specs with OpenSpec, enforces 160+ architecture rules as automated tests and blocks non-compliant changes in GitHub Actions CI.
         es: Creé atdd-kit, un sistema de guardrails que mantiene el código generado por IA dentro de la arquitectura. Genera specs con OpenSpec, valida más de 160 reglas de arquitectura como tests automatizados y bloquea en el CI de GitHub Actions los cambios que no las cumplen.
       - id: design
@@ -619,13 +647,13 @@ experience:
         en: "Designed the platform's core mechanisms and documented them as ADRs (90+ in the repo): the authorization model (scoped read/write data, per-role field mapping), the audit trail (temporal tables, EF Core interceptor) and the Engagement/Company data restructuring."
         es: "Diseñé los mecanismos centrales de la plataforma y los documenté como ADRs (más de 90 en el repo): el modelo de autorización (datos de lectura/escritura con alcance, mapeo de campos por rol), la auditoría (tablas temporales, interceptor de EF Core) y la reestructuración de datos Engagement/Company."
       - id: security
-        in: [generic, staff, sa]
-        rank: {sa: 3}
+        in: [generic, staff, sa, fullstack-svitla]
+        rank: {sa: 3, fullstack-svitla: 4}
         en: "Hardened the platform's Azure footprint end to end: identity-based access between services, closed network exposure and restricted SQL Server access."
         es: "Reforcé la seguridad de la plataforma en Azure de punta a punta: acceso por identidad entre servicios, red cerrada y SQL Server restringido."
       - id: litellm
-        in: [generic, ai, sa, staff, go]
-        rank: {ai: 5, sa: 1}
+        in: [generic, ai, sa, staff, go, fullstack-svitla]
+        rank: {ai: 5, sa: 1, fullstack-svitla: 5}
         en: "Designed and built the company-wide LLM gateway (LiteLLM) for engineers and for products with agentic capabilities, local and hosted models, as a production-grade Azure deployment with spend tracking per team and model: Terraform (24 resources), App Service, private PostgreSQL, Key Vault, Entra ID, Application Insights, budget alerts."
         es: "Diseñé y construí el gateway de LLMs de toda la empresa (LiteLLM), para ingenieros y para productos con capacidades agénticas, con modelos locales y de suscripción, como despliegue productivo en Azure con gasto por equipo y modelo: Terraform (24 recursos), App Service, PostgreSQL privado, Key Vault, Entra ID, Application Insights, alertas de presupuesto."
       - id: gotools
@@ -677,12 +705,18 @@ experience:
     highlights:
       - en: Led two concurrent delivery teams of 3–4 engineers each with Agile practices.
         es: Lideré dos equipos de desarrollo en simultáneo (3 a 4 ingenieros cada uno) con prácticas ágiles.
-      - in: [staff, sa, ai]
+      - in: [staff, sa, ai, fullstack-svitla]
+        rank: {fullstack-svitla: 2}
         en: Led the migration of legacy PHP applications to Node.js (NestJS) and React.
         es: Lideré la migración de aplicaciones legacy en PHP a Node.js (NestJS) y React.
-      - in: [sa]
+      - in: [sa, fullstack-svitla]
+        rank: {fullstack-svitla: 1}
         en: Owned the lifecycle of enterprise .NET 6 / React applications, from design to production support.
         es: Fui responsable del ciclo de vida de aplicaciones empresariales .NET 6 / React, desde el diseño hasta el soporte en producción.
+      - in: [fullstack-svitla]
+        rank: {fullstack-svitla: 3}
+        en: Worked on mobile applications with React Native.
+        es: Trabajé en aplicaciones móviles con React Native.
       - in: [em]
         en: Mentored senior and junior engineers in Clean Code and SOLID principles.
         es: Formé a ingenieros senior y junior en Clean Code y principios SOLID.
@@ -696,7 +730,10 @@ experience:
       - rank: {sa: 1}
         en: "Architected a collections hub for a wholesale bank (2026) from client requirements to an approved design: LikeC4 model with 21 views, 7 ADRs and 19 recorded decisions on Spring, Kafka with outbox/inbox, Keycloak and OpenShift, sized for 5,000 TPS."
         es: "Diseñé la arquitectura de un hub de cobranzas para un banco mayorista (2026), de los requerimientos al diseño aprobado: modelo LikeC4 de 21 vistas, 7 ADRs y 19 decisiones sobre Spring, Kafka con outbox/inbox, Keycloak y OpenShift, para 5.000 TPS."
-      - in: [staff, sa, ai, em]
+      - in: [fullstack-svitla]
+        en: Built mobile apps with React Native for freelance clients and personal projects.
+        es: Construí apps móviles con React Native para clientes freelance y proyectos personales.
+      - in: [staff, sa, ai, em, fullstack-svitla]
         en: Migrated a legacy ASP.NET MVC application from .NET Framework 4 to .NET Core 5, cutting server response times by 30%.
         es: Migré una aplicación ASP.NET MVC legacy de .NET Framework 4 a .NET Core 5 y reduje un 30% el tiempo de respuesta del servidor.
       - in: [em]
@@ -723,7 +760,7 @@ projects:
       en: "Agent-built product: a .NET / Avalonia desktop app plus MCP hosts (~37 tools) for daily reports, GitHub boards and effort analysis. I designed it (24 ADRs, LikeC4 model, architecture tests) and had parallel Claude Code subagents implement its ~380-issue backlog with token cost tracked per ticket; 960+ tests."
       es: "Producto construido con agentes: app de escritorio .NET / Avalonia más hosts MCP (~37 tools) para reportes diarios, tableros de GitHub y análisis de esfuerzo. Lo diseñé (24 ADRs, modelo LikeC4, tests de arquitectura) y su backlog de ~380 issues lo implementaron subagentes de Claude Code en paralelo, con costo en tokens por ticket; más de 960 tests."
   - label: {en: Open source, es: Open source}
-    in: [generic, staff, ai, go]
+    in: [generic, staff, ai, go, fullstack-svitla]
     details:
       en: "pnpm/pnpm#15724 (merged): fix for Windows `.cmd` shims broken by `%` in paths, in Rust and TypeScript with tests. microsoft/aspire#20652: SQL `WithRepl` failure on CRLF scripts."
       es: "pnpm/pnpm#15724 (mergeado): fix de los shims `.cmd` de Windows rotos por un `%` en la ruta, en Rust y TypeScript con tests. microsoft/aspire#20652: falla de `WithRepl` de SQL con scripts CRLF."
